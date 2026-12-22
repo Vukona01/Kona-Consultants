@@ -14,10 +14,10 @@ var f=document.getElementById('wa-form');
 if(f){f.addEventListener('submit',function(e){
   e.preventDefault();
   var d=new FormData(f);
-  var t='Hello Kona Consultants,\n'
+  var t='Hello Kona Consultant,\n'
    +'Name: '+(d.get('name')||'')+'\n'
    +'Business: '+(d.get('business')||'')+'\n'
    +'I need: '+(d.get('need')||'')+'\n'
    +'Message: '+(d.get('message')||'');
-  window.open('https://wa.me/27614861737?text='+encodeURIComponent(t),'_blank','noopener');
+  window.open('https://wa.me/27735806241?text='+encodeURIComponent(t),'_blank','noopener');
 });}
